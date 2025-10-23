@@ -42,6 +42,29 @@ body {
   display: block;
 }
 
+.carousel-indicators [data-bs-target]{
+  background-color:#000 !important;
+  opacity:1 !important;
+  box-shadow:0 0 0 2px #fff;
+}
+.carousel-indicators .active{
+  background-color:#fff !important;
+  box-shadow:0 0 0 2px #000;
+}
+
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon{
+  filter: invert(1);
+}
+.carousel-control-prev,
+.carousel-control-next{
+  background: rgba(0,0,0,.45);
+  width:44px; height:44px; border-radius:50%;
+  top:50%; transform:translateY(-50%);
+}
+
+
 #about {
   display: flex;
   background-color: #F6D2B8;
@@ -106,7 +129,7 @@ body {
 
 .nav-pills .nav-link.active,
 .nav-pills .show > .nav-link {
-  color: #fff;
+  color: #000;
   background-color: #BEB45A;
   border-radius: 0;
 }
